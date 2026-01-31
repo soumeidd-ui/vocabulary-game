@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#f6fafb" />
+  <title>Vocabulary Quiz — Học từ vựng</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vocab_game.css">
+</head>
+<body>
+  <div class="background-decor" aria-hidden="true"></div>
+  <div class="app">
+    <header class="top">
+      <div class="top-inner">
+        <h1>Vocabulary Quiz</h1>
+        <p class="desc">Đoán nghĩa từ tiếng Anh — 5 câu hỏi cơ bản</p>
+      </div>
+      <div class="badge">Học nhanh • Thân thiện</div>
+    </header>
+
+    <main class="card" id="gameCard">
+      <div id="startScreen" class="center">
+        <h2>Bắt đầu học từ mới</h2>
+        <button id="startBtn" class="btn primary">Start</button>
+        <p class="small">5 câu hỏi — chọn nghĩa đúng (ngắn gọn). Có icon minh họa.</p>
+      </div>
+
+      <div id="questionArea" class="hidden">
+        <div class="meta">
+          <div id="progress">Câu 1 / 5</div>
+          <div id="score">Điểm: 0</div>
+        </div>
+        <div class="progress-bar" aria-hidden="true"><div id="progressFill"></div></div>
+        <div class="icon" id="icon" aria-hidden="true">🧩</div>
+        <div class="word" id="word">word</div>
+        <div id="choices" class="choices">
+          <!-- choice buttons injected here -->
+        </div>
+        <div id="feedback" class="small" aria-live="polite"></div>
+        <div class="center" style="margin-top:12px;">
+          <button id="nextBtn" class="btn" style="display:none">Next</button>
+        </div>
+      </div>
+
+      <div id="resultScreen" class="hidden center">
+        <h2 id="finalTitle">Kết thúc</h2>
+        <p id="finalText">Bạn trả lời đúng X/5</p>
+        <button id="restartBtn" class="btn primary">Chơi lại</button>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <small>Thiết kế nhẹ, tối ưu để tải nhanh.</small>
+    </footer>
+  </div>
+
+  <script src="vocab_game.js" defer></script>
+</body>
+</html>
